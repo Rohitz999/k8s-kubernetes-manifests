@@ -1,0 +1,8 @@
+.env
+*.secret.yaml
+*.secret.yml
+*.pem
+*.key
+kubeconfig
+*.kubeconfig
+.DS_Store
